@@ -24,11 +24,16 @@ I enjoy turning real business needs into practical technology solutions. My back
 | Cloud & enterprise | Oracle Cloud Infrastructure, Oracle Fusion |
 | AI & security | AI foundations, cybersecurity |
 
-## Featured project
+## Featured projects
 
 | Project | What it demonstrates |
 | --- | --- |
 | [Onboarding Insights](https://github.com/nanarii1/onboarding-insights) | Python, SQL, ETL, data validation, employee onboarding KPIs and automated tests. |
+| [Smart Finance API](https://github.com/nanarii1/smart-finance-api) | Java, Spring Boot, PostgreSQL, REST endpoints and decimal financial calculations. |
+| [AI Knowledge Assistant](https://github.com/nanarii1/ai-knowledge-assistant) | Python, TF-IDF retrieval, source citations and optional local language model generation. |
+| [CyberShield Analytics](https://github.com/nanarii1/cybershield-analytics) | Defensive security analytics, SQLite, log validation and explainable alert rules. |
+| [Sales Intelligence](https://github.com/nanarii1/sales-intelligence) | Python, SQL, ETL, sales KPIs and an interactive HTML dashboard. |
+| [Employee Journey](https://github.com/nanarii1/employee-journey) | HTML, CSS, JavaScript, role-based onboarding checklists and local progress persistence. |
 
 My portfolio projects are independent learning demonstrations using synthetic or public data, not confidential employer data. Initial implementations are developed with AI assistance and intended for hands-on review and improvement.
 
