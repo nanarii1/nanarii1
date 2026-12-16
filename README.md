@@ -24,9 +24,13 @@ I enjoy turning real business needs into practical technology solutions. My back
 | Cloud & enterprise | Oracle Cloud Infrastructure, Oracle Fusion |
 | AI & security | AI foundations, cybersecurity |
 
-## Portfolio focus
+## Featured project
 
-I'm building practical portfolio projects that explore data pipelines, backend services, business analytics and AI. The projects use fictional or public information, not confidential employer data.
+| Project | What it demonstrates |
+| --- | --- |
+| [Onboarding Insights](https://github.com/nanarii1/onboarding-insights) | Python, SQL, ETL, data validation, employee onboarding KPIs and automated tests. |
+
+My portfolio projects are independent learning demonstrations using synthetic or public data, not confidential employer data. Initial implementations are developed with AI assistance and intended for hands-on review and improvement.
 
 ## Certifications
 
