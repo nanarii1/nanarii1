@@ -1,0 +1,42 @@
+# Hi, I'm Mariana Bernardes 👋
+
+**Software Engineering graduate · Data Analytics · Business Systems · AI & Cybersecurity**
+
+I enjoy turning real business needs into practical technology solutions. My background combines software engineering, data analysis and a human-centered approach to problem solving.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/marianacsbernardes/)
+
+## About me
+
+- 🎓 Software Engineering and Social Work degrees, with postgraduate studies in Artificial Intelligence and Cybersecurity.
+- 💼 Former Oracle GenO intern: business requirements, relational databases, system integration and collaboration with technical, functional and sales teams.
+- 📊 Former PwC apprentice: data analysis, Power BI dashboards and process automation with Alteryx.
+- 🌱 Led an intern team project to improve employee onboarding through a centralized platform with personalized employee profiles.
+- 🌎 Advanced English and intermediate Spanish. Open to junior opportunities in software engineering, data analytics and systems analysis.
+
+## Technical toolkit
+
+| Area | Tools and knowledge |
+| --- | --- |
+| Data & BI | SQL, Power BI, Excel, Alteryx, ETL |
+| Development | Python, Java fundamentals, Git, REST API fundamentals |
+| Databases | MySQL, PostgreSQL, relational databases |
+| Cloud & enterprise | Oracle Cloud Infrastructure, Oracle Fusion |
+| AI & security | AI foundations, cybersecurity |
+
+## Portfolio focus
+
+I'm building practical portfolio projects that explore data pipelines, backend services, business analytics and AI. The projects use fictional or public information, not confidential employer data.
+
+## Certifications
+
+- Oracle Cloud Infrastructure 2025 Certified Architect Associate
+- Oracle Cloud Infrastructure 2025 Certified Foundations Associate
+- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
+- Oracle Data Platform 2025 Certified Foundations Associate
+- MySQL HeatWave Implementation Certification
+- Oracle Fusion Cloud Financials: Receivables and Collections 2026 Certified Implementation Professional
+
+## Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/marianacsbernardes/) · [GitHub](https://github.com/nanarii1)
