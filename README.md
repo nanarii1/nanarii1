@@ -2,6 +2,8 @@
 
 **Software Engineering graduate · Data Analytics · Business Systems · AI & Cybersecurity**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-31648C?style=flat-square) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square) ![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-C74634?style=flat-square)
+
 I enjoy turning real business needs into practical technology solutions. My background combines software engineering, data analysis and a human-centered approach to problem solving.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/marianacsbernardes/)
@@ -24,16 +26,35 @@ I enjoy turning real business needs into practical technology solutions. My back
 | Cloud & enterprise | Oracle Cloud Infrastructure, Oracle Fusion |
 | AI & security | AI foundations, cybersecurity |
 
-## Featured projects
+## Portfolio projects
+
+[**Development roadmap & Kanban board**](https://github.com/users/nanarii1/projects/1)
+
+### Data, BI & cloud
 
 | Project | What it demonstrates |
 | --- | --- |
-| [Onboarding Insights](https://github.com/nanarii1/onboarding-insights) | Python, SQL, ETL, data validation, employee onboarding KPIs and automated tests. |
-| [Smart Finance API](https://github.com/nanarii1/smart-finance-api) | Java, Spring Boot, PostgreSQL, REST endpoints and decimal financial calculations. |
-| [AI Knowledge Assistant](https://github.com/nanarii1/ai-knowledge-assistant) | Python, TF-IDF retrieval, source citations and optional local language model generation. |
-| [CyberShield Analytics](https://github.com/nanarii1/cybershield-analytics) | Defensive security analytics, SQLite, log validation and explainable alert rules. |
-| [Sales Intelligence](https://github.com/nanarii1/sales-intelligence) | Python, SQL, ETL, sales KPIs and an interactive HTML dashboard. |
-| [Employee Journey](https://github.com/nanarii1/employee-journey) | HTML, CSS, JavaScript, role-based onboarding checklists and local progress persistence. |
+| [Onboarding Insights](https://github.com/nanarii1/onboarding-insights) | Python, SQL, ETL, data quality and onboarding KPIs. |
+| [Cloud Data Pipeline](https://github.com/nanarii1/cloud-data-pipeline) | Validated NDJSON, BigQuery-ready SQL and quality metrics. |
+| [Sales Intelligence](https://github.com/nanarii1/sales-intelligence) | Sales KPIs, interactive filtering and CSV export. |
+| [People Analytics](https://github.com/nanarii1/people-analytics) | Headcount, aggregate turnover and absence metrics. |
+| [ESG & Sustainability Dashboard](https://github.com/nanarii1/esg-sustainability-dashboard) | Environmental metrics for energy, water, waste and recycling. |
+
+### Software engineering & business systems
+
+| Project | What it demonstrates |
+| --- | --- |
+| [Smart Finance API](https://github.com/nanarii1/smart-finance-api) | Java, Spring Boot, PostgreSQL and paginated REST endpoints. |
+| [Employee Journey](https://github.com/nanarii1/employee-journey) | Responsive onboarding portal, JavaScript and browser tests. |
+| [Brazilian Tax Engine](https://github.com/nanarii1/brazilian-tax-engine) | Configurable fictional business rules, decimal rounding and auditability. |
+| [Business Process Automation](https://github.com/nanarii1/business-process-automation) | Workflow routing, validation, idempotency and SQLite audit trail. |
+
+### AI & cybersecurity
+
+| Project | What it demonstrates |
+| --- | --- |
+| [AI Knowledge Assistant](https://github.com/nanarii1/ai-knowledge-assistant) | TF-IDF retrieval, citations and evaluation. |
+| [CyberShield Analytics](https://github.com/nanarii1/cybershield-analytics) | Defensive security analytics, configurable alert rules and SQL. |
 
 My portfolio projects are independent learning demonstrations using synthetic or public data, not confidential employer data.
 
