@@ -36,5 +36,3 @@ No Linux sem interface gráfica, use `QT_QPA_PLATFORM=offscreen /usr/bin/python3
 ## Limites de interpretação
 
 Cada coordenada representa um ponto associado a um município. A posição desse ponto não determina quanto do território fica dentro do círculo. Pontes, relevo e rede viária podem alterar bastante a distância percorrida. Para estudar acesso real, seria preciso escolher endereços de origem e destino e calcular rotas.
-
-Projeto de portfólio desenvolvido com apoio de IA.
