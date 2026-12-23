@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="790" viewBox="0 0 1080 790">
+<rect width="1080" height="790" fill="#f5f8fa"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#15344b">
+<text x="40" y="44" font-size="15" font-weight="700" fill="#10736d" text-anchor="start">SANTA CATARINA    /    ANÁLISE DE PROXIMIDADE</text>
+<text x="40" y="92" font-size="34" font-weight="700" fill="#15344b" text-anchor="start">Quais pontos ficam a até 20 km de Florianópolis?</text>
+<text x="40" y="125" font-size="19" font-weight="400" fill="#15344b" text-anchor="start">Distância em linha reta entre pontos de referência municipais</text>
+<circle cx="441" cy="495" r="200.0" fill="#d9f3ee" stroke="#258982" stroke-dasharray="6 5"/>
+<text x="42" y="193" font-size="17" font-weight="700" fill="#15344b" text-anchor="start">N</text>
+<path d="M49 202l-8 26 8-6 8 6z" fill="#15344b"/>
+<rect x="685" y="163" width="360" height="534" rx="14" fill="white"/>
+<circle cx="441.0" cy="495.0" r="8" fill="#15344b" stroke="white" stroke-width="2"/>
+<text x="455.0" y="501.0" font-size="15" font-weight="700" fill="#15344b" text-anchor="start">Florianópolis</text>
+<circle cx="352.81690163721794" cy="514.4574333652668" r="8" fill="#007568" stroke="white" stroke-width="2"/>
+<text x="338.81690163721794" y="519.4574333652668" font-size="15" font-weight="700" fill="#007568" text-anchor="end">São José</text>
+<text x="707" y="279" font-size="16" font-weight="400" fill="#007568" text-anchor="start">São José</text>
+<text x="1021" y="279" font-size="17" font-weight="700" fill="#007568" text-anchor="end">9,0</text>
+<circle cx="319.47389049574736" cy="549.1888637292012" r="8" fill="#007568" stroke="white" stroke-width="2"/>
+<text x="334.47389049574736" y="556.1888637292012" font-size="15" font-weight="700" fill="#007568" text-anchor="start">Palhoça</text>
+<text x="707" y="320" font-size="16" font-weight="400" fill="#007568" text-anchor="start">Palhoça</text>
+<text x="1021" y="320" font-size="17" font-weight="700" fill="#007568" text-anchor="end">13,3</text>
+<circle cx="332.3779614094575" cy="383.6956952411123" r="8" fill="#007568" stroke="white" stroke-width="2"/>
+<text x="346.3779614094575" y="389.6956952411123" font-size="15" font-weight="700" fill="#007568" text-anchor="start">Biguaçu</text>
+<text x="707" y="361" font-size="16" font-weight="400" fill="#007568" text-anchor="start">Biguaçu</text>
+<text x="1021" y="361" font-size="17" font-weight="700" fill="#007568" text-anchor="end">15,6</text>
+<circle cx="226.96812525116258" cy="407.35898317582905" r="8" fill="#aa4527" stroke="white" stroke-width="2"/>
+<text x="212.96812525116258" y="413.35898317582905" font-size="15" font-weight="700" fill="#aa4527" text-anchor="end">Antônio Carlos</text>
+<text x="707" y="402" font-size="16" font-weight="400" fill="#aa4527" text-anchor="start">Antônio Carlos</text>
+<text x="1021" y="402" font-size="17" font-weight="700" fill="#aa4527" text-anchor="end">23,1</text>
+<circle cx="208.54779340430744" cy="591.1536256757472" r="8" fill="#aa4527" stroke="white" stroke-width="2"/>
+<text x="222.54779340430744" y="581.1536256757472" font-size="15" font-weight="700" fill="#aa4527" text-anchor="start">Santo Amaro da Imperatriz</text>
+<text x="707" y="443" font-size="16" font-weight="400" fill="#aa4527" text-anchor="start">Santo Amaro da Imperatriz</text>
+<text x="1021" y="443" font-size="17" font-weight="700" fill="#aa4527" text-anchor="end">25,2</text>
+<circle cx="187.70340263057966" cy="459.2001892393455" r="8" fill="#aa4527" stroke="white" stroke-width="2"/>
+<text x="201.70340263057966" y="465.2001892393455" font-size="15" font-weight="700" fill="#aa4527" text-anchor="start">São Pedro de Alcântara</text>
+<text x="707" y="484" font-size="16" font-weight="400" fill="#aa4527" text-anchor="start">São Pedro de Alcântara</text>
+<text x="1021" y="484" font-size="17" font-weight="700" fill="#aa4527" text-anchor="end">25,6</text>
+<circle cx="165.9118710435252" cy="602.6980285581201" r="8" fill="#aa4527" stroke="white" stroke-width="2"/>
+<text x="155.9118710435252" y="631.6980285581201" font-size="15" font-weight="700" fill="#aa4527" text-anchor="end">Águas Mornas</text>
+<text x="707" y="525" font-size="16" font-weight="400" fill="#aa4527" text-anchor="start">Águas Mornas</text>
+<text x="1021" y="525" font-size="17" font-weight="700" fill="#aa4527" text-anchor="end">29,5</text>
+<circle cx="437.2685319515073" cy="187.48962242918088" r="8" fill="#aa4527" stroke="white" stroke-width="2"/>
+<text x="425.2685319515073" y="180.48962242918088" font-size="15" font-weight="700" fill="#aa4527" text-anchor="end">Governador Celso Ramos</text>
+<text x="707" y="566" font-size="16" font-weight="400" fill="#aa4527" text-anchor="start">Governador Celso Ramos</text>
+<text x="1021" y="566" font-size="17" font-weight="700" fill="#aa4527" text-anchor="end">30,8</text>
+<text x="707" y="203" font-size="23" font-weight="700" fill="#15344b" text-anchor="start">3 de 8 dentro do raio</text>
+<text x="707" y="237" font-size="13" font-weight="700" fill="#15344b" text-anchor="start">PONTO MUNICIPAL</text>
+<text x="1021" y="237" font-size="13" font-weight="700" fill="#15344b" text-anchor="end">KM</text>
+<text x="707" y="628" font-size="16" font-weight="700" fill="#007568" text-anchor="start">●  Até 20 km</text>
+<text x="707" y="663" font-size="16" font-weight="700" fill="#aa4527" text-anchor="start">●  Acima de 20 km</text>
+<path d="M43 678v8h100v-8" stroke="#15344b" stroke-width="3" fill="none"/>
+<text x="68" y="672" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">10 km</text>
+<text x="40" y="740" font-size="16" font-weight="700" fill="#15344b" text-anchor="start">Pontos de referência não representam limites municipais, trajetos ou tempo de deslocamento.</text>
+<text x="40" y="769" font-size="14" font-weight="400" fill="#15344b" text-anchor="start">Fonte  kelvins/municipios-brasileiros   •   SIRGAS 2000 / UTM 22S   •   Norte da quadrícula</text>
+</g></svg>
